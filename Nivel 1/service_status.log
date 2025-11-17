@@ -1,0 +1,9 @@
+2025-11-10 09:04:47 - nginx - active
+2025-11-10 09:04:47 - INFO: nginx is active
+[2025-11-10 09:17:53] ALERTA: El servicio nginx está inactivo.
+[2025-11-10 09:19:15] ALERTA: El servicio nginx está inactivo.
+[2025-11-10 09:21:26] ALERTA: El servicio nginx está inactivo.
+[2025-11-10 09:26:28] ALERTA: El servicio nginxA está inactivo.
+[2025-11-10 09:26:53] INFO: El servicio nginx está activo.
+[2025-11-10 09:26:59] ALERTA: El servicio nginxA está inactivo.
+[2025-11-10 09:27:06] INFO: El servicio nginx está activo.
